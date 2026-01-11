@@ -1,0 +1,17 @@
+.counter {
+    text-align: center;
+    margin-top: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.count {
+    font-size: 32px;
+    margin: 20px 0;
+}
+
+.buttons button {
+    font-size: 18px;
+    padding:  6px 14px;
+    margin: 0 6px;
+    cursor: pointer;
+}
